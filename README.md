@@ -1,5 +1,6 @@
-## Hi there 👋
+## I'm JeongMin 👋
 
+- 📮  **Email jmini0102@gmail.com**
 <!--
 **jeongminiii/jeongminiii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
