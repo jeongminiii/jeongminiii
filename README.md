@@ -27,7 +27,6 @@
 - Web & Mobile Application Development
 - Payment & Authentication Integration
 - CI/CD & Cloud Deployment
-- Interested in Backend Development
 
 ### 📬 Contact
 
